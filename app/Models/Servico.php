@@ -8,3 +8,4 @@ class Servico extends Model
 {
     //
 }
+protected $fillable = ['nome', 'descricao', 'preco', 'imagem'];
